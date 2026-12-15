@@ -2,28 +2,30 @@
 
 All notable changes to the SuperPrompt Framework project will be documented in this file.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-15
+
 ### Added
-- N/A
+
+- `TRADEMARKS.md`: the CoachSteff name and signature are all rights reserved (B-001).
+- `BACKLOG.md` (B-001).
+- A README top with release, licence, brand and educational-example badges, and the educational-example notice (B-001).
 
 ### Changed
-- N/A
 
-### Deprecated
-- N/A
+- `CONTRIBUTING.md` says the repository takes no contributions and may be copied under its licence (B-001).
+- The README, getting started guide, prompt index, FAQ, quick start, workflow guide and the examples and templates
+  READMEs no longer invite contributions; the release workflow's notes no longer point to issues and discussions (B-001).
+- `package.json` is at 1.3.0 and no longer points to the issue tracker (B-001).
+- GitHub issues and projects are off, topics are updated (B-001).
 
 ### Removed
-- N/A
 
-### Fixed
-- N/A
-
-### Security
-- N/A
+- The issue templates and the pull request template (B-001).
 
 ## [1.2.1] - 2025-12-30
 
@@ -158,3 +160,10 @@ This release builds upon research into "The Convergence of Context Engineering a
 - [Keep a Changelog](https://keepachangelog.com/)
 - [Semantic Versioning](https://semver.org/)
 - [SuperPrompt Framework](https://github.com/CoachSteff/superprompt)
+
+[Unreleased]: https://github.com/CoachSteff/superprompt/compare/v1.3.0...HEAD
+[1.3.0]: https://github.com/CoachSteff/superprompt/compare/v1.2.1...v1.3.0
+[1.2.1]: https://github.com/CoachSteff/superprompt/compare/v1.2.0...v1.2.1
+[1.2.0]: https://github.com/CoachSteff/superprompt/compare/v1.1.0...v1.2.0
+[1.1.0]: https://github.com/CoachSteff/superprompt/compare/v1.0.0...v1.1.0
+[1.0.0]: https://github.com/CoachSteff/superprompt/releases/tag/v1.0.0
