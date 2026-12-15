@@ -134,19 +134,10 @@ Superprompts work for any task where you need structured thinking:
 
 ---
 
-## Contributing
+## Copying and adapting
 
-This is an open framework. Contributions are welcome!
-
-**How to contribute:**
-1. Fork the repository
-2. Create a branch: `git checkout -b feat/your-prompt-name`
-3. Add your prompt to `/examples` or pattern to `/docs/patterns.md`
-4. Update [PROMPTS.md](PROMPTS.md) with tags and description
-5. Commit with a conventional message: `git commit -m "feat: Add [description]"`
-6. Open a pull request
-
-See the [workflow guide](docs/workflow.md) for detailed instructions.
+This is an educational example and takes no contributions, see [CONTRIBUTING.md](CONTRIBUTING.md). Copy the prompts and
+adapt them; the [workflow guide](docs/workflow.md) shows how to develop and test your own.
 
 ---
 
@@ -157,7 +148,6 @@ This framework is licensed under **CC-BY 4.0** (Creative Commons Attribution 4.0
 **What this means:**
 - You can use, modify, and share any superprompt (including for commercial use)
 - You must attribute the original creator: **Steff Vanhaverbeke** ([coachsteff.live](https://coachsteff.live))
-- All contributions are licensed CC-BY 4.0
 
 **Required attribution format:**
 ```
@@ -174,7 +164,6 @@ License: CC-BY 4.0 — Attribution: Steff Vanhaverbeke (coachsteff.live)
 I help professionals and teams build the uniquely human capabilities that matter most in an AI-driven world. My work focuses on cognitive agility, flexible thinking, and the human side of AI adoption.
 
 - 🌐 Website: [coachsteff.live](https://coachsteff.live)
-- 📧 Email: [steff@coachsteff.live](mailto:steff@coachsteff.live)
 - 💼 LinkedIn: [steffvanhaverbeke](https://linkedin.com/in/steffvanhaverbeke)
 - 🐦 Twitter: [@coachsteff](https://twitter.com/coachsteff)
 

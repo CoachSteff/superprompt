@@ -1,9 +1,19 @@
 # SuperPrompt Framework
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![GitHub release](https://img.shields.io/github/release/CoachSteff/superprompt.svg)](https://github.com/CoachSteff/superprompt/releases)
-[![GitHub issues](https://img.shields.io/github/issues/CoachSteff/superprompt.svg)](https://github.com/CoachSteff/superprompt/issues)
-[![GitHub stars](https://img.shields.io/github/stars/CoachSteff/superprompt?style=social)](https://github.com/CoachSteff/superprompt/stargazers)
+A framework for structured AI prompts, by Steff Vanhaverbeke, [CoachSteff.live](https://coachsteff.live).
+
+[![Release](https://img.shields.io/github/v/release/CoachSteff/superprompt?color=00BFFF&label=release)](https://github.com/CoachSteff/superprompt/releases)
+[![Licence: MIT](https://img.shields.io/github/license/CoachSteff/superprompt?color=659E2E)](LICENSE)
+[![Brand: all rights reserved](https://img.shields.io/badge/brand-all%20rights%20reserved-393939)](TRADEMARKS.md)
+[![Educational example](https://img.shields.io/badge/purpose-educational%20example-7E00FF)](CONTRIBUTING.md)
+[![Contributions: not accepted](https://img.shields.io/badge/contributions-not%20accepted-A61C38)](CONTRIBUTING.md)
+[![Keep a Changelog](https://img.shields.io/badge/changelog-keep%20a%20changelog-393939)](CHANGELOG.md)
+[![Semantic Versioning](https://img.shields.io/badge/semver-2.0.0-393939)](https://semver.org)
+[![Markdown prompts](https://img.shields.io/badge/format-markdown%20prompts-393939)](PROMPTS.md)
+
+> **An example for educational purposes.** This is the real framework Steff uses for her own prompts, published so
+> others can learn from it. Copy it freely and make it your own; please do not contribute to it. No issues or pull
+> requests, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 > **A practical, tool-agnostic framework for designing structured AI prompts that produce predictable, reusable results.**
 
@@ -497,20 +507,12 @@ Eight ready-to-use superprompts you can copy and adapt:
 
 ---
 
-## 🤝 Contributing
+## Copying and adapting
 
-This is an open framework. Contributions are welcome.
-
-**How to contribute:**
-
-1. Fork the repository
-2. Create a branch: `git checkout -b feat/your-prompt-name`
-3. Add your prompt to `/examples` or pattern to `/docs/patterns.md`
-4. Update [PROMPTS.md](PROMPTS.md) with tags and description
-5. Commit with a conventional message: `git commit -m "feat: Add [description]"`
-6. Open a pull request
-
-See the [workflow guide](docs/workflow.md) for detailed instructions.
+This repository is an educational example and takes no contributions: no issues, no pull requests, see
+[CONTRIBUTING.md](CONTRIBUTING.md). Copy the prompts and patterns, adapt them, and keep the attribution below. Leave
+out the CoachSteff brand ([TRADEMARKS.md](TRADEMARKS.md)). The [workflow guide](docs/workflow.md) shows how to
+develop and test a prompt of your own.
 
 ---
 
@@ -521,7 +523,6 @@ This framework is licensed under **CC-BY 4.0** (Creative Commons Attribution 4.0
 **What this means:**
 - You can use, modify, and share any superprompt (including for commercial use)
 - You must attribute the original creator: **Steff Vanhaverbeke** ([coachsteff.live](https://coachsteff.live))
-- All contributions are licensed CC-BY 4.0
 
 **Required attribution format:**
 ```
@@ -540,7 +541,6 @@ See [LICENSE](LICENSE) for full details.
 I help professionals and teams build the uniquely human capabilities that matter most in an AI-driven world. My work focuses on cognitive agility, flexible thinking, and the human side of AI adoption.
 
 - 🌐 Website: [coachsteff.live](https://coachsteff.live)
-- 📧 Email: [steff@coachsteff.live](mailto:steff@coachsteff.live)
 - 💼 LinkedIn: [steffvanhaverbeke](https://linkedin.com/in/steffvanhaverbeke)
 - 🐦 Twitter: [@coachsteff](https://twitter.com/coachsteff)
 

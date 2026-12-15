@@ -94,15 +94,9 @@ The SuperPrompt Framework acknowledges the broader CRAFT prompt engineering comm
 
 ---
 
-## Contribution & Collaboration
+## Updates
 
-The prompt engineering community continues to evolve these frameworks. If you know of other significant CRAFT framework variants or contributors that should be acknowledged, please:
-
-1. Open an issue in this repository
-2. Provide publication details and links
-3. Note the key contribution or distinction
-
-We'll update this attribution document to maintain accurate historical context.
+The prompt engineering community continues to evolve these frameworks. This repository takes no issues or pull requests (see [CONTRIBUTING.md](../CONTRIBUTING.md)). Steff updates this attribution document from her own backlog to keep the historical context accurate.
 
 ---
 

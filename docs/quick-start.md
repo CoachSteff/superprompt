@@ -81,14 +81,14 @@ See nine complete, copy-ready superprompts in the `/examples` folder:
 
 ## 10. Share or Save Your Prompt
 
-If your prompt works well, save it to your personal knowledge base or contribute it to this repo. Follow the [workflow guide](workflow.md) for instructions on naming, tagging, and committing prompts.
+If your prompt works well, save it to your personal knowledge base. Follow the [workflow guide](workflow.md) for instructions on naming, tagging, and committing prompts.
 
 ---
 
 ## What's Next?
 
 - **Deep dive:** Read the [FAQ](faq.md) to understand common questions and pitfalls.
-- **Contribute:** Add your own patterns or examples to the repo.
+- **Make it yours:** Copy the repo and add your own patterns or examples.
 - **Practice:** The best way to learn superprompting is to use it. Start with a real task you have this week and build a superprompt for it.
 
 ---

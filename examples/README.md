@@ -76,18 +76,16 @@ Each example demonstrates specific patterns from the SuperPrompt Framework:
 
 See `/docs/patterns.md` for detailed pattern descriptions.
 
-## Contributing Examples
+## Writing your own examples
 
-Have a superprompt that could help others? Submit it as an example:
+This repository takes no contributions, see [CONTRIBUTING.md](../CONTRIBUTING.md). To write an example in your own
+copy:
 
-1. **Structure it** following CRAFTER v0.2 format exactly
+1. **Structure it** following the CRAFTER v0.2 format exactly
 2. **Test it thoroughly** with multiple real-world inputs
 3. **Include comprehensive examples** with input/output demonstrations
 4. **Add refining guidance** for common customization needs
 5. **Identify the pattern** used (if applicable)
-6. **Submit a PR** with your example
-
-See `/CONTRIBUTING.md` for detailed guidelines.
 
 ## Quality Standards
 

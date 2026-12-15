@@ -67,13 +67,7 @@ jobs:
           
           ### Documentation
           - [README](https://github.com/${{ github.repository }}#readme)
-          - [Contributing](https://github.com/${{ github.repository }}/blob/main/CONTRIBUTING.md)
           - [Security](https://github.com/${{ github.repository }}/blob/main/SECURITY.md)
-          
-          ### Support
-          - 🐛 [Report Issues](https://github.com/${{ github.repository }}/issues)
-          - 💬 [Discussions](https://github.com/${{ github.repository }}/discussions)
-          - 📧 [Security](mailto:steff@coachsteff.live)
         draft: false
         prerelease: false
         

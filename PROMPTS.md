@@ -222,9 +222,9 @@ Use tags to filter and find what you need. Patterns are reusable reasoning struc
 
 ---
 
-## Contributing
+## Adding your own
 
-Want to add your own superprompt or pattern? Follow the [workflow guide](docs/workflow.md) and submit a pull request. Don't forget to add your contribution to this index with tags and a description.
+This index is maintained by Steff and takes no contributions, see [CONTRIBUTING.md](CONTRIBUTING.md). To build a prompt of your own, follow the [workflow guide](docs/workflow.md).
 
 ---
 

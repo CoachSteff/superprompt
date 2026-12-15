@@ -244,9 +244,8 @@ All superprompts in this repo are licensed **CC-BY 4.0** (Creative Commons Attri
 - You must attribute the original creator: Steff Vanhaverbeke (coachsteff.live)
 - You can use superprompts in commercial projects
 
-**When contributing:**
-- By submitting a prompt, you agree to license it under CC-BY 4.0
-- You retain copyright but grant others the right to use your work with attribution
+**When you share a prompt of your own:**
+- Choose the licence that suits you and say so in the file
 - If you're adapting someone else's prompt, credit them in your file
 
 ---

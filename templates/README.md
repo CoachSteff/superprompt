@@ -59,17 +59,15 @@ When generating superprompts:
 3. If no template fits, build from `/ai-context/01-CRAFTER-SPEC.md`
 4. Document which template you used (if any)
 
-## Contributing Templates
+## Writing your own templates
 
-Have a superprompt that could help others? Submit it as a template:
+This repository takes no contributions, see [CONTRIBUTING.md](../CONTRIBUTING.md). To write a template in your own
+copy:
 
-1. **Structure it** following CRAFTER format
+1. **Structure it** following the CRAFTER format
 2. **Mark adaptation zones** clearly
 3. **Add use cases** and anti-patterns
 4. **Test it** with at least 2 different inputs
-5. **Submit a PR** with your template
-
-See `/CONTRIBUTING.md` for detailed guidelines.
 
 ---
 

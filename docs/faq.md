@@ -190,15 +190,16 @@ Check the `/examples` folder for nine complete superprompts:
 
 ---
 
-## How do I contribute a new pattern or example?
+## How do I add a pattern or example of my own?
 
-Follow the 5-step workflow in [workflow.md](workflow.md):
+This repository takes no contributions (see [CONTRIBUTING.md](../CONTRIBUTING.md)), but you can follow the 5-step
+workflow in [workflow.md](workflow.md) in your own copy:
 
 1. Draft your prompt
 2. Test it in at least two AI tools
 3. Score it with the evaluation rubric
 4. Document it with tags and metadata
-5. Commit with a conventional commit message and open a pull request
+5. Commit it with a conventional commit message
 
 ---
 
@@ -210,11 +211,10 @@ Learn more at [coachsteff.live](https://coachsteff.live).
 
 ---
 
-## Where can I get help or report issues?
+## Where can I get help?
 
-- **GitHub Issues:** Open an issue on the [repo](https://github.com/CoachSteff/superprompt-framework)
-- **Email:** steff@coachsteff.live
-- **LinkedIn:** [Steff Vanhaverbeke](https://linkedin.com/in/steffvanhaverbeke)
+This repository takes no issues or pull requests. Start with the [getting started guide](../GETTING_STARTED.md) and
+this FAQ. Steff's work is at [coachsteff.live](https://coachsteff.live).
 
 ---
 
